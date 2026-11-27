@@ -13,6 +13,7 @@ def janken():
     punts_jugador = 0
     punts_robot = 0
     rondes = 0
+    oponent = robot.robot()
 
     while True:
         if mode == "1":
@@ -27,7 +28,7 @@ def janken():
             print("Jugada no vàlida.")
             continue
 
-        jugada_robot = robot.jugar()  # <-- canvia pel nom real de la funció
+        jugada_robot = oponent.playing()
         print("El robot ha triat:", jugada_robot)
         rondes += 1
 
